@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Movie Search App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    🎬 Movie Search App
+  </header>
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search movie..." />
+    <button type="button" id="searchBtn">Search</button>
+  </div>
+
+  <div id="movies" class="movies-container"></div>
+
+  <script src="script.js"></script>
+
+  <div id="movieModal" class="modal hidden">
+  <div class="modal-content">
+    <span id="closeModal">&times;</span>
+    <div id="modalBody"></div>
+  </div>
+</div>
+</body>
+</html>
